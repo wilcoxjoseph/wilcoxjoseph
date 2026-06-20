@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Joseph Wilcox 👋
 
-<!--
-**wilcoxjoseph/wilcoxjoseph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering graduate from Auburn University with a Certificate in Artificial Intelligence Engineering. I'm passionate about building AI-powered applications, machine learning systems, and full-stack software that solves real-world problems.
 
-Here are some ideas to get you started:
+## 🚀 Currently Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* AI Resume & Cover Letter Generator
+* Full-stack web applications using React and Node.js
+* Expanding my knowledge of Artificial Intelligence and Machine Learning
+
+## 🛠️ Technologies & Tools
+
+* Python
+* Java
+* JavaScript
+* React
+* Node.js
+* SQL
+* Git & GitHub
+* REST APIs
+* Linux
+
+## 📫 Connect With Me
+
+* LinkedIn: linkedin.com/in/joseph-wilcox-8214062a4
+* Email: [wilcoxjoseph11@gmail.com](mailto:wilcoxjoseph11@gmail.com)
+
+Thanks for visiting my profile!
